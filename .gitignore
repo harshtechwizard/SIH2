@@ -1,0 +1,15 @@
+# Ignore virtual environment
+face_emotion_env/
+
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Ignore environment variables or secrets
+.env
+
+# Optional: Ignore VS Code settings
+.vscode/
+
+# Optional: Ignore Jupyter checkpoints
+.ipynb_checkpoints/
